@@ -1,3 +1,8 @@
+#![no_std]
+extern crate alloc;
+
+use alloc::string::String;
+
 use unicode_normalization::UnicodeNormalization;
 
 extern crate unicode_normalization;
